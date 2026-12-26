@@ -1,0 +1,8 @@
+name = 'HNAP (D-Link and others)'
+path = '/HNAP1/'
+require = '''GetDeviceSettings'''
+
+[fields]
+model = '''<ModelName>([^<]+)<'''
+hardware = '''<HardwareVersion>([^<]+)<'''
+firmware = '''<FirmwareVersion>([^<]+)<'''

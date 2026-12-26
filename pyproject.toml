@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "routerscope"
+version = "2.7.0"
+description = "Router security intelligence and network reconnaissance for Linux"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.13"
+dependencies = ["typer>=0.12", "rich>=13", "cryptography>=42", "reportlab>=4", "pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+browser = ["playwright>=1.40"]
+
+[project.scripts]
+routerscope = "routerscope.cli.app:app"
+
+[tool.setuptools.packages.find]
+include = ["routerscope*"]
+
+[tool.setuptools.package-data]
+"routerscope.router" = ["fingerprints/*.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

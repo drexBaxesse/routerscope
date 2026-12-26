@@ -1,0 +1,6 @@
+name = 'OpenWrt LuCI footer'
+path = '/cgi-bin/luci'
+require = '''LuCI'''
+
+[fields]
+firmware = '''OpenWrt\s+(\d+\.\d+[\w.-]*)'''

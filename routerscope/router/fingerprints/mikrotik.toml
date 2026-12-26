@@ -1,0 +1,6 @@
+name = 'MikroTik RouterOS'
+path = '/'
+require = '''RouterOS'''
+
+[fields]
+firmware = '''RouterOS\s+v(\d+\.[\w.]+)'''

@@ -1,0 +1,8 @@
+name = 'D-Link DevInfo'
+path = '/DevInfo.txt'
+require = '''Model Name'''
+
+[fields]
+model = '''Model Name\s*:\s*([^\r\n<]+)'''
+hardware = '''Hardware Version\s*:\s*([^\r\n<]+)'''
+firmware = '''Firmware (?:External )?Version\s*:\s*([^\r\n<]+)'''

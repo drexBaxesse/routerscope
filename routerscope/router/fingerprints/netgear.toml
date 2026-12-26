@@ -1,0 +1,7 @@
+name = 'NETGEAR currentsetting'
+path = '/currentsetting.htm'
+require = '''(?m)^Firmware='''
+
+[fields]
+model = '''(?m)^Model=([^\r\n<]+)'''
+firmware = '''(?m)^Firmware=([^\r\n<]+)'''
